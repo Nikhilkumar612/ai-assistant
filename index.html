@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Assistant – Android ऐप डाउनलोड</title>
+<style>
+  :root {
+    --bg: #ffffff; --text: #1b1b1f; --muted: #5f6368; --panel: #f4f5f7;
+    --border: #e1e3e8; --accent: #1a73e8; --on-accent: #ffffff; --warn-bg: #fff4ce; --warn-text: #5c4400;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #121316; --text: #ececf0; --muted: #a0a4ab; --panel: #1c1e23;
+      --border: #2d3038; --accent: #8ab4f8; --on-accent: #0b1220; --warn-bg: #3a3017; --warn-text: #f3dfa2;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; background: var(--bg); color: var(--text);
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, "Noto Sans Devanagari", sans-serif;
+    line-height: 1.6;
+  }
+  main { max-width: 640px; margin: 0 auto; padding: 32px 16px 56px; }
+  h1 { font-size: 1.9rem; margin: 0 0 8px; }
+  h2 { font-size: 1.2rem; margin: 32px 0 10px; }
+  p { margin: 0 0 12px; }
+  .lead { color: var(--muted); font-size: 1.05rem; }
+  .btn {
+    display: block; text-align: center; text-decoration: none; margin: 24px 0 6px;
+    background: var(--accent); color: var(--on-accent); font-weight: 700; font-size: 1.15rem;
+    padding: 16px 20px; border-radius: 14px;
+  }
+  .btn:focus-visible { outline: 3px solid var(--text); outline-offset: 3px; }
+  .small { color: var(--muted); font-size: .9rem; text-align: center; }
+  ul, ol { padding-left: 1.3rem; margin: 0 0 12px; }
+  li { margin-bottom: 6px; }
+  .card { background: var(--panel); border: 1px solid var(--border); border-radius: 14px; padding: 14px 16px; }
+  .warn { background: var(--warn-bg); color: var(--warn-text); border-radius: 14px; padding: 14px 16px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>AI Assistant</h1>
+  <p class="lead">बोलकर या टाइप करके फ़ोन का काम कराओ: बातचीत, ऐप खोलना, गाना चलाना, कॉल लगाना और इंटरनेट पर खोज।</p>
+
+  <a class="btn" id="download" href="#">APK डाउनलोड करो</a>
+  <p class="small">सिर्फ़ Android फ़ोन के लिए · यह Play Store का ऐप नहीं है</p>
+
+  <h2>इंस्टॉल कैसे करें</h2>
+  <ol>
+    <li>ऊपर का बटन दबाकर फ़ाइल डाउनलोड करो। Chrome चेतावनी दे तो <b>Download anyway</b> चुनो।</li>
+    <li>फ़ाइल खोलो और <b>Install</b> दबाओ। "Install unknown apps" की इजाज़त माँगे तो <b>Allow</b> करो।</li>
+    <li>Play Protect रोके तो <b>Install anyway</b> चुनो।</li>
+    <li>ऐप खोलो। बोलने वाला गाइड अपने-आप शुरू होगा और आगे के कदम बताएगा।</li>
+  </ol>
+
+  <h2>पहली बार सेटअप</h2>
+  <div class="card">
+    <ul>
+      <li><b>Gemini की key:</b> मुफ़्त है। ऐप के Settings में "Get key" दबाकर अपनी key बनाओ।</li>
+      <li><b>स्क्रीन कंट्रोल:</b> फ़ोन की Accessibility सेटिंग में AI Assistant चालू करो।</li>
+      <li><b>इजाज़तें:</b> माइक, कॉन्टैक्ट्स और फ़ोन की इजाज़त Allow करो।</li>
+    </ul>
+  </div>
+
+  <h2>यह कौन सी इजाज़तें लेता है और क्यों</h2>
+  <ul>
+    <li><b>माइक:</b> आपकी आवाज़ सुनने के लिए।</li>
+    <li><b>कॉन्टैक्ट्स और फ़ोन:</b> नाम से कॉल लगाने के लिए।</li>
+    <li><b>Accessibility:</b> आपके कहने पर दूसरे ऐप में टैप और टाइप करने के लिए।</li>
+    <li><b>इंटरनेट:</b> सवाल Google के Gemini को भेजने के लिए।</li>
+  </ul>
+
+  <div class="warn">
+    बैंक, UPI, Settings और पासवर्ड वाली स्क्रीन पर ऐप अपने-आप रुक जाता है। पासवर्ड, OTP या पेमेंट वह कभी नहीं भरता।
+    कुछ गड़बड़ लगे तो स्क्रीन पर आने वाला <b>STOP</b> बटन दबाओ। इसे सिर्फ़ अपने भरोसे के फ़ोन पर चलाओ।
+  </div>
+
+  <h2>अपडेट</h2>
+  <p>नया वर्ज़न आने पर इसी पेज से APK दोबारा डाउनलोड करके पुराने ऐप के ऊपर इंस्टॉल कर दो। आपकी key और सेटिंग्स बनी रहेंगी।</p>
+</main>
+
+<script>
+  // The download link is built from the page's own address, so no username needs to be typed in.
+  // https://<user>.github.io/<repo>/  ->  https://github.com/<user>/<repo>/releases/latest/download/AIAssistant.apk
+  (function () {
+    var user = location.hostname.split('.')[0];
+    var repo = location.pathname.split('/').filter(Boolean)[0] || '';
+    var a = document.getElementById('download');
+    if (location.hostname.indexOf('github.io') !== -1 && repo) {
+      a.href = 'https://github.com/' + user + '/' + repo + '/releases/latest/download/AIAssistant.apk';
+    } else {
+      a.textContent = 'लिंक अभी तैयार नहीं है';
+    }
+  })();
+</script>
+</body>
+</html>
